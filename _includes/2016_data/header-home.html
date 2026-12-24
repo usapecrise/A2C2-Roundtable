@@ -1,45 +1,114 @@
-<!-- Navigation -->
-    <nav class="navbar navbar-default navbar-default-color navbar-fixed-top">
+<header>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar navbar-default navbar-fixed-top workshop-navbar">
+
         <div class="container">
-            <!-- Brand and toggle get grouped for better mobile display -->
-            <div class="navbar-header page-scroll">
-                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+
+            <div class="navbar-header">
+
+                <!-- Mobile menu -->
+                <button type="button"
+                        class="navbar-toggle"
+                        data-toggle="collapse"
+                        data-target="#bs-example-navbar-collapse-1"
+                        aria-expanded="false"
+                        aria-controls="bs-example-navbar-collapse-1">
+
                     <span class="sr-only">Toggle navigation</span>
                     <span class="icon-bar"></span>
                     <span class="icon-bar"></span>
                     <span class="icon-bar"></span>
+
                 </button>
-                <a class="navbar-brand page-scroll" href="/">Name</a>
+
+                <!-- Official event logos -->
+                <a class="navbar-brand page-scroll" href="#page-top">
+
+                    <img src="{{ '/css/2016_style/img/event-logo.png' | relative_url }}"
+                         alt="Official Event Logos">
+
+                </a>
+
             </div>
 
-            <!-- Collect the nav links, forms, and other content for toggling -->
-            <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+            <!-- Navigation links -->
+            <div class="collapse navbar-collapse"
+                 id="bs-example-navbar-collapse-1">
+
                 <ul class="nav navbar-nav navbar-right">
-                    <li class="hidden">
-                        <a href="/"></a>
-                    </li>
+
                     <li>
-                        <a class="page-scroll" href="#speakers">Speakers</a>
+                        <a class="page-scroll" href="#intro">About</a>
                     </li>
+
                     <li>
-                        <a class="page-scroll" href="/2016/agenda">Agenda</a>
+                        <a class="page-scroll" href="#register">Register</a>
                     </li>
-                    <li>
-                        <a class="page-scroll" href="#about">About</a>
-                    </li>
+
                     <li>
                         <a class="page-scroll" href="#contact">Contact</a>
                     </li>
+
                 </ul>
+
             </div>
-            <!-- /.navbar-collapse -->
+
         </div>
-        <!-- /.container-fluid -->
+
     </nav>
 
-<!--
-        {% for page in site.pages %}
-          {% if page.title %}<a class="page-link" href="{{ page.url | prepend: site.baseurl }}">{{ page.title }}</a>{% endif %}
-        {% endfor %}
- -->
+    <!-- HERO SECTION -->
+    <div class="container">
 
+        <div class="intro-text">
+
+            <div class="hero-eyebrow">
+                APEC &nbsp;·&nbsp; Viet Nam 2027
+            </div>
+
+            <h1 class="hero-title">
+                APEC Alliance for
+                <span>Supply Chain Connectivity</span>
+                <span>Regional Roundtable</span>
+            </h1>
+
+            <p class="hero-tagline">
+                Advancing Supply Chain Traceability,
+                Customs Efficiency, and Resilience
+            </p>
+
+            <div class="hero-details">
+
+                <span>
+                    <i class="fa fa-calendar" aria-hidden="true"></i>
+                    January 2027
+                </span>
+
+                <span>
+                    <i class="fa fa-map-marker" aria-hidden="true"></i>
+                    Ha Noi, Viet Nam
+                </span>
+
+            </div>
+
+            <div class="hero-actions">
+
+                <a href="#register"
+                   class="page-scroll hero-button hero-button-primary">
+                    Register
+                </a>
+
+                <a href="#intro"
+                   class="page-scroll hero-button hero-button-secondary">
+                    View Details
+                    <i class="fa fa-angle-right" aria-hidden="true"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
