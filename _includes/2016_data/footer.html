@@ -1,19 +1,51 @@
-<footer>
+<footer class="workshop-footer">
 
-    <p class="footer-text">
-        © {{ 'now' | date: "%Y" }} US APEC-RISE Program
-        <span class="divider">·</span>
-        All rights reserved.
-    </p>
+    <div class="container">
 
-    <ul class="list-inline social-buttons">
-        {% for network in site.social %}
-        <li>
-            <a href="{{ network.url }}">
-                <i class="fa fa-{{ network.title }}"></i>
-            </a>
-        </li>
-        {% endfor %}
-    </ul>
+        <div class="footer-main">
+
+            <!-- Event information -->
+            <div class="footer-event">
+
+                <h3>
+                    APEC Alliance for Supply Chain Connectivity
+                    Regional Roundtable
+                </h3>
+
+                <p>
+                    January 2027 &nbsp;·&nbsp; Ha Noi, Viet Nam
+                </p>
+
+            </div>
+
+            <!-- Footer navigation -->
+            <div class="footer-navigation">
+
+                <a class="page-scroll" href="#intro">
+                    About
+                </a>
+
+                <a class="page-scroll" href="#register">
+                    Register
+                </a>
+
+                <a class="page-scroll" href="#contact">
+                    Contact
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Footer bottom -->
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2027 US APEC-RISE
+            </p>
+
+        </div>
+
+    </div>
 
 </footer>
