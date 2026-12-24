@@ -1,25 +1,36 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
-{% include 2016_data/head.html %}
+    {% include 2016_data/head.html %}
 
-<body id="page-top" class="index">
+    <body id="page-top" class="index">
 
-    {% include 2017_data/header-home.html %}
-    {% include 2017_data/intro.html %}
-    {% include 2016_data/contact.html %}
+        <!-- Navigation and hero -->
+        {% include 2017_data/header-home.html %}
 
-    <!-- Hidden speaker content -->
-    {% include 2017_data/speakers_info.html %}
+        <!-- About the roundtable -->
+        {% include 2017_data/intro.html %}
 
-    <!-- Footer LAST -->
-    {% include 2016_data/footer.html %}
+        <!-- Registration temporarily disabled -->
+        {% comment %}
+        {% include 2017_data/register.html %}
+        {% endcomment %}
 
-    <!-- Back to top -->
-<a href="#page-top" id="backToTop" aria-label="Back to top"></a>
+        <!-- Contact information -->
+        {% include 2016_data/contact.html %}
 
-    {% include 2016_data/js.html %}
+        <!-- Footer -->
+        {% include 2016_data/footer.html %}
 
-</body>
+        <!-- Back to top button -->
+        <a href="#page-top"
+           id="backToTop"
+           aria-label="Back to top">
+        </a>
+
+        <!-- JavaScript -->
+        {% include 2016_data/js.html %}
+
+    </body>
 
 </html>
